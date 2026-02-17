@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CyberConnecto — Cybersecurity Nexus</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg fx-scanlines"></div>
+  <header class="header">
+    <div class="branding">
+      <span class="brand glitch" data-text="CyberConnecto">CyberConnecto</span>
+      <span class="subtitle type">Cybersecurity Nexus</span>
+    </div>
+    <div class="controls">
+      <input id="search" type="text" placeholder="Search resources">
+      <div id="categories" class="categories"></div>
+    </div>
+  </header>
+  <main class="main">
+    <section id="stats" class="stats">
+      <div class="stat">
+        <span id="countTotal" class="stat-number">0</span>
+        <span class="stat-label">Total</span>
+      </div>
+      <div class="stat">
+        <span id="countShown" class="stat-number">0</span>
+        <span class="stat-label">Shown</span>
+      </div>
+      <div class="stat">
+        <span id="activeCategory" class="stat-number">All</span>
+        <span class="stat-label">Category</span>
+      </div>
+    </section>
+    <section id="grid" class="grid"></section>
+  </main>
+  <footer class="footer">
+    <div class="footer-inner">
+      <span>Built with HTML, CSS, and JS</span>
+      <span>Images are site favicons</span>
+      <span>Use responsibly</span>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
